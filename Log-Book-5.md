@@ -7,6 +7,11 @@ Complete the steps outlined on the ASP.NET Razor Pages tutorial – steps 4-5:
 •	Migrations
 •	Create a complex data model
 
+GITHUB LINK:
+
+https://github.com/BNU-550/asp-razor-contoso-kayleysyrett.git
+
+
 Provide evidence of the following in the form of screenshots:
 
 Migrations:
