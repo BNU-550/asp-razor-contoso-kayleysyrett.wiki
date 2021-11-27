@@ -11,6 +11,8 @@ Provide evidence of the following in the form of screenshots:
 
 Migrations:
 -	Database successfully dropped
+
+
 -	Initial migration successfully created
 -	Remove the EnsureCreated() option and show that the app still runs successfully
 
