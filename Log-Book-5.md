@@ -41,6 +41,10 @@ Complex data model:
 ![TimesNotVisible](https://user-images.githubusercontent.com/73078305/143691311-2dca8908-db73-46d3-8381-88a1e72995ca.JPG)
 
 -	Show client-side validation working on the Create New Student page
+
+![CS Validation](https://user-images.githubusercontent.com/73078305/143691317-20c68e9b-d6e7-43f3-9aa3-408ae8df79a6.JPG)
+![CS Validation2](https://user-images.githubusercontent.com/73078305/143691320-38b2dac8-6484-476f-b2b9-cec0090a9570.JPG)
+
 -	Successfully create and apply a new database migration
 -	Update existing entities and create all new entities specified in tutorial
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
