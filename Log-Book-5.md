@@ -23,6 +23,9 @@ Migrations:
 
 -	Remove the EnsureCreated() option and show that the app still runs successfully
 
+![ensureCreated](https://user-images.githubusercontent.com/73078305/143690633-ad459519-874b-4557-ba48-63a99a7b3c13.JPG)
+![ensureCreated Still Working](https://user-images.githubusercontent.com/73078305/143690635-ded4b25e-aad2-418e-8e7b-219573406dfb.JPG)
+
 Complex data model:
 -	Demonstrate the addition of data annotations on the model
 -	Show that times are no longer visible on the Student listings for “Enrollment date”
