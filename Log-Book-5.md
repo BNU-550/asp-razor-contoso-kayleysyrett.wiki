@@ -37,6 +37,9 @@ Complex data model:
 ![Annotations](https://user-images.githubusercontent.com/73078305/143691294-3006b114-e07e-458a-8b0c-7ea40d53bdae.JPG)
 
 -	Show that times are no longer visible on the Student listings for “Enrollment date”
+
+![TimesNotVisible](https://user-images.githubusercontent.com/73078305/143691311-2dca8908-db73-46d3-8381-88a1e72995ca.JPG)
+
 -	Show client-side validation working on the Create New Student page
 -	Successfully create and apply a new database migration
 -	Update existing entities and create all new entities specified in tutorial
