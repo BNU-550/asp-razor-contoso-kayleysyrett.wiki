@@ -17,6 +17,8 @@ Migrations:
 
 -	Initial migration successfully created
 
+![InitialCreate](https://user-images.githubusercontent.com/73078305/143690618-95668328-cf78-4715-b235-c25850a03bb4.JPG)
+![InitialCreate2](https://user-images.githubusercontent.com/73078305/143690620-ddee6776-390c-4f0e-9a60-ea3b246ad0cf.JPG)
 
 
 -	Remove the EnsureCreated() option and show that the app still runs successfully
