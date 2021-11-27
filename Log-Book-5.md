@@ -12,8 +12,13 @@ Provide evidence of the following in the form of screenshots:
 Migrations:
 -	Database successfully dropped
 
+![DB Dropped](https://user-images.githubusercontent.com/73078305/143690592-789a82cf-9550-4bed-b1dc-905a1bcc7c8a.JPG)
+
 
 -	Initial migration successfully created
+
+
+
 -	Remove the EnsureCreated() option and show that the app still runs successfully
 
 Complex data model:
