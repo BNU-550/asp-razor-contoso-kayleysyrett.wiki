@@ -33,6 +33,9 @@ Migrations:
 
 Complex data model:
 -	Demonstrate the addition of data annotations on the model
+
+![Annotations](https://user-images.githubusercontent.com/73078305/143691294-3006b114-e07e-458a-8b0c-7ea40d53bdae.JPG)
+
 -	Show that times are no longer visible on the Student listings for “Enrollment date”
 -	Show client-side validation working on the Create New Student page
 -	Successfully create and apply a new database migration
