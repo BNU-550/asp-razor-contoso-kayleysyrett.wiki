@@ -51,6 +51,3 @@ Complex data model:
 
 ![Module Updated DB](https://user-images.githubusercontent.com/73078305/143703387-e3c7487e-99dc-46ff-ae5c-cd3c37f9705b.JPG)
 ![newEntities](https://user-images.githubusercontent.com/73078305/143703440-d78c437b-13dc-453e-a068-eea7fb9495d1.JPG)
-
-
-[INSERT SCREENSHOTS FOR EACH POINT ABOVE]
